@@ -220,6 +220,26 @@
     "permanent": true
   },
   {
+    "source": "/happy-holidays-means-holy-days",
+    "destination": "/article/happy-holidays-means-holy-days",
+    "permanent": true
+  },
+  {
+    "source": "/happy-holidays-means-holy-days/",
+    "destination": "/article/happy-holidays-means-holy-days",
+    "permanent": true
+  },
+  {
+    "source": "/:year(\\d{4})/:month(\\d{2})/happy-holidays-means-holy-days",
+    "destination": "/article/happy-holidays-means-holy-days",
+    "permanent": true
+  },
+  {
+    "source": "/:year(\\d{4})/:month(\\d{2})/happy-holidays-means-holy-days/",
+    "destination": "/article/happy-holidays-means-holy-days",
+    "permanent": true
+  },
+  {
     "source": "/history-of-the-flatbread-called-pizza",
     "destination": "/article/flatbreads-and-the-evolution-of-pizza",
     "permanent": true
@@ -737,6 +757,26 @@
   {
     "source": "/:year(\\d{4})/:month(\\d{2})/the-origin-of-thumbs-up/",
     "destination": "/article/the-dark-origin-of-thumbs-up",
+    "permanent": true
+  },
+  {
+    "source": "/the-origin-of-toilet-paper",
+    "destination": "/article/the-origin-of-toilet-paper",
+    "permanent": true
+  },
+  {
+    "source": "/the-origin-of-toilet-paper/",
+    "destination": "/article/the-origin-of-toilet-paper",
+    "permanent": true
+  },
+  {
+    "source": "/:year(\\d{4})/:month(\\d{2})/the-origin-of-toilet-paper",
+    "destination": "/article/the-origin-of-toilet-paper",
+    "permanent": true
+  },
+  {
+    "source": "/:year(\\d{4})/:month(\\d{2})/the-origin-of-toilet-paper/",
+    "destination": "/article/the-origin-of-toilet-paper",
     "permanent": true
   },
   {

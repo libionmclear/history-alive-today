@@ -9,6 +9,8 @@ export interface ImageSize {
 }
 
 export const imageSizes: Record<string, ImageSize> = {
+  "/images/kronoscript-card.png": { width: 786, height: 576 },
+  "/images/kronoscript-mark.png": { width: 1171, height: 1178 },
   "/images/uploads/2021/02/Ancient-Gold-forks.jpg": { width: 819, height: 307 },
   "/images/uploads/2021/02/Antique-Americana-Barberpole.jpg": { width: 398, height: 1060 },
   "/images/uploads/2021/02/Babylon-handshake-768x554.jpg": { width: 768, height: 554 },
@@ -300,6 +302,15 @@ export const imageSizes: Record<string, ImageSize> = {
   "/images/uploads/2026/09/venice-rialto-carpaccio.jpg": { width: 2400, height: 2257 },
   "/images/uploads/2026/09/vetutius-shrine-fresco.jpg": { width: 1920, height: 1278 },
   "/images/uploads/2026/09/vienna-cafe-griensteidl-1896.jpg": { width: 1490, height: 997 },
+  "/images/uploads/2026/12/book-of-kells-chi-rho.jpg": { width: 1123, height: 1558 },
+  "/images/uploads/2026/12/first-christmas-card-1843.jpg": { width: 1600, height: 1018 },
+  "/images/uploads/2026/12/gayetty-medicated-paper-1859.jpg": { width: 440, height: 653 },
+  "/images/uploads/2026/12/ostraka-themistocles.jpg": { width: 1062, height: 996 },
+  "/images/uploads/2026/12/peterborough-chronicle.jpg": { width: 896, height: 1370 },
+  "/images/uploads/2026/12/roman-latrines-ostia.jpg": { width: 1024, height: 768 },
+  "/images/uploads/2026/12/tersorium-replica.jpg": { width: 1600, height: 934 },
+  "/images/uploads/2026/12/tres-riches-heures-january.jpg": { width: 1280, height: 1439 },
+  "/images/uploads/2026/12/wheeler-patent-1891.png": { width: 1936, height: 2998 },
 };
 
 export function getImageSize(src: string): ImageSize | undefined {
