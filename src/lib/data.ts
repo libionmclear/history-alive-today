@@ -23,13 +23,13 @@ export const categoryLabels: Record<Category, string> = {
 export const articles: Article[] = [
   {
     id: 69,
-    slug: 'happy-holidays-means-holy-days',
-    title: 'Happy Holidays Means Happy Holy Days',
+    slug: 'happy-holidays-still-means-christmas',
+    title: 'Happy Holidays Still Means Christmas',
     category: 'things-we-say',
     categoryLabel: 'Things we say',
     date: 'December 16, 2026',
     author: 'Libion McLear',
-    excerpt: 'Say “Happy Holidays” to keep things neutral and you have just wished someone happy holy days. The word has been Christian for over a thousand years, so you might as well enjoy it.',
+    excerpt: 'Wish someone “Happy Holidays” and you have wished them a happy holy day. What most people never notice is which holy day. In December, it is Christmas.',
     image: '/images/uploads/2026/12/first-christmas-card-1843.jpg',
   },
   {
@@ -41,7 +41,7 @@ export const articles: Article[] = [
     date: 'December 16, 2026',
     author: 'Libion McLear',
     excerpt: 'Commercial toilet paper only went on sale in 1857. Before that the Greeks wiped with broken pottery, the Romans may have shared a sponge, and a Chinese scholar refused to use the classics.',
-    image: '/images/uploads/2026/12/roman-latrines-ostia.jpg',
+    image: '/images/uploads/2026/12/greek-terracotta-shard.jpg',
   },
   {
     id: 67,

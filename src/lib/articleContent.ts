@@ -9,10 +9,10 @@ export interface ContentSection {
 }
 
 export const articleContent: Record<string, ContentSection[]> = {
-  'happy-holidays-means-holy-days': [
-    { type: 'image', src: '/images/uploads/2026/12/first-christmas-card-1843.jpg', alt: 'The first commercial Christmas card, 1843: a family raising glasses at a festive table, framed by scenes of feeding and clothing the poor, with the words “A Merry Christmas and a Happy New Year to You”.', caption: '1843: the first Christmas card. It already covered two holidays.' },
-    { type: 'text', text: 'Every December, somebody swaps “Merry Christmas” for “Happy Holidays” to keep things neutral. It is a kind thought. It is also, as far as the English language is concerned, no escape at all.' },
-    { type: 'text', text: 'Holiday means holy day. That is not a pun and it is not a sermon. It is simply what the word is.' },
+  'happy-holidays-still-means-christmas': [
+    { type: 'image', src: '/images/uploads/2026/12/first-christmas-card-1843.jpg', alt: 'The first commercial Christmas card, 1843: a family raising glasses at a festive table, framed by scenes of feeding and clothing the poor, with the words “A Merry Christmas and a Happy New Year to You”.', caption: '1843: the first Christmas card. Nobody had to guess which holiday.' },
+    { type: 'text', text: 'Every December, more shop signs, office emails and greeting cards say “Happy Holidays” instead of “Merry Christmas”. What almost nobody realises is that the two say the same thing.' },
+    { type: 'text', text: 'Holiday means holy day. And in late December there is one holy day the whole season hangs on. Wish someone happy holidays and you are wishing them a happy Christmas, whether you meant to or not.' },
     { type: 'heading', text: 'A Day That Belonged to God' },
     { type: 'text', text: 'In Old English the word was hāligdæg: hālig, “holy”, plus dæg, “day”. It appears in writing by about 950, and it meant exactly what it said: a Sunday, a saint’s feast, a day set apart for church.' },
     { type: 'text', text: 'A holy day had one very practical side effect. You did not work. By the 1300s the word was carrying both meanings at once, a religious feast and a day off. In the 1500s the two finally split. “Holy day” kept the church. “Holiday” kept the fun, and a shorter first vowel.' },
@@ -21,7 +21,7 @@ export const articleContent: Record<string, ContentSection[]> = {
     { type: 'heading', text: 'King Alfred’s Twelve Days Off' },
     { type: 'image', src: '/images/uploads/2026/12/tres-riches-heures-january.jpg', alt: 'A medieval manuscript painting of the Duke of Berry at a richly laid table, surrounded by guests and servants, with a sign above reading “Approche, approche”.', caption: 'New Year’s Day around 1410: day eight of the twelve. The sign behind the Duke of Berry says “Come closer”.' },
     { type: 'text', text: 'One of the oldest English laws about time off is about Christmas. Around 890, Alfred the Great’s law code listed the days every free man was to be given: twelve days at Christmas, two weeks around Easter, a week in August and a handful of saints’ days.' },
-    { type: 'text', text: 'Twelve days at Christmas, written into law more than eleven centuries ago. Not everyone shared it, because the enslaved were left out. But for free households the season ran from Christmas Day to Epiphany on 6 January. That is why we still sing about twelve days, and why “the holidays” have always meant a stretch of time, not a single date.' },
+    { type: 'text', text: 'Twelve days at Christmas, written into law more than eleven centuries ago. Not everyone shared it, because the enslaved were left out. But for free households the season ran from Christmas Day to Epiphany on 6 January. That is why we still sing about the twelve days of Christmas. They were never twelve separate holidays. They were one feast, Christmas, kept for twelve days.' },
     { type: 'heading', text: 'Christmas Was Always in the Name' },
     { type: 'text', text: 'The other half of the greeting is just as plain. Christmas is Old English Cristes mæsse: Christ’s Mass, the church service for his birth. Say either word and you have said the same thing twice.' },
     { type: 'heading', text: 'The X in Xmas' },
@@ -34,11 +34,12 @@ export const articleContent: Record<string, ContentSection[]> = {
     { type: 'text', text: 'So who first wished anyone a merry Christmas? The usual answer is Bishop John Fisher, locked in the Tower of London, who wrote to Thomas Cromwell on 22 December 1534 asking for a shirt, a sheet, some books and a priest, and signed off by wishing him a merry Christmas. It was a generous thing to say to the man who had helped put him there.' },
     { type: 'text', text: 'Fisher may not be first. Letter-hunters have since turned up a merry Christmas sent to Cromwell in 1533, and a bishop of Hereford using the phrase in 1520. The race is still open. What all the early ones share is that Christmas was named, and merry, which then meant cheerful and pleasant rather than tipsy, came along for the ride.' },
     { type: 'heading', text: 'When “Happy Holidays” Arrived' },
-    { type: 'text', text: 'In the 1800s the British used “the holidays” for school breaks, usually the summer ones. As a December greeting, “Happy Holidays” spread through American advertising by the late 1930s, a handy way for a shop or a cigarette brand to cover Christmas and New Year in one line.' },
-    { type: 'text', text: 'Henry Cole had done the same job in 1843. His card, the first one ever sold, said “A Merry Christmas and a Happy New Year to You”. Two holy days, one card.' },
-    { type: 'heading', text: 'So Say It Anyway' },
-    { type: 'text', text: 'Here is the cheerful part. Whatever words you choose, you cannot get out of it. Happy Holidays is happy holy days. Xmas is Christ in Greek. Even “the holidays” are the twelve days Alfred gave his people off work.' },
-    { type: 'text', text: 'So there is no need to tiptoe. The holiday is a holy day, and it has been a very good one for more than a thousand years. Merry Christmas, and, quite literally, happy holidays.' },
+    { type: 'text', text: 'In the 1800s the British used “the holidays” for school breaks, usually the summer ones. As a December greeting, “Happy Holidays” spread through American advertising by the late 1930s, meant to cover Christmas and New Year in one line.' },
+    { type: 'text', text: 'But New Year’s Day was never a holiday apart from Christmas. In the church calendar it is the eighth day of Christmas, kept for centuries as the feast of Christ’s naming and circumcision. Epiphany, on 6 January, is the twelfth. Every holy day in the season is a Christmas one.' },
+    { type: 'text', text: 'Henry Cole had done the same job in 1843. His card, the first one ever sold, said “A Merry Christmas and a Happy New Year to You”. Christmas first, and its eighth day after it.' },
+    { type: 'heading', text: 'Now You Know' },
+    { type: 'text', text: 'So here is the part most people never hear. Whatever words you choose, the meaning is the same. Happy Holidays is happy holy day. Xmas is Christ in Greek. Even “the holidays” are the twelve days of Christmas that Alfred gave his people off work.' },
+    { type: 'text', text: 'The next time someone wishes you happy holidays, you will know what they really said. The holy day is Christmas, and it has been for more than a thousand years. Merry Christmas.' },
     { type: 'heading', text: 'Fun Fact' },
     { type: 'text', text: 'The halibut is a holiday fish. Its name comes from Middle English hali, “holy”, plus butte, “flatfish”: the holy flatfish, eaten on holy days when meat was off the menu. Every halibut steak is a small, scaly holiday.' },
     { type: 'heading', text: 'Sources' },
@@ -60,7 +61,7 @@ export const articleContent: Record<string, ContentSection[]> = {
     { type: 'text', text: 'All images public domain: Christmas card by John Callcott Horsley, 1843; Très Riches Heures of the Duke of Berry, January, Musée Condé, Chantilly; Book of Kells, folio 34r, Trinity College Dublin; Anglo-Saxon Chronicle, Peterborough manuscript, Bodleian Library MS Laud Misc. 636.' },
   ],
   'the-origin-of-toilet-paper': [
-    { type: 'image', src: '/images/uploads/2026/12/roman-latrines-ostia.jpg', alt: 'A row of stone Roman latrine seats set side by side along a wall at Ostia Antica.', caption: 'No partitions, no paper, plenty of conversation.' },
+    { type: 'image', src: '/images/uploads/2026/12/greek-terracotta-shard.jpg', alt: 'A broken fragment of an ancient Athenian terracotta plate with black-figure decoration.', caption: 'Once a nice Athenian plate. Shards like this did not go to waste.' },
     { type: 'text', text: 'Toilet paper feels like one of those things that has always been there, like bread or arguments. It has not. Commercial toilet paper went on sale in New York in 1857.' },
     { type: 'text', text: 'For the few thousand years before that, people wiped with whatever lay to hand, and history kept surprisingly good notes.' },
     { type: 'heading', text: 'The Greeks Used the Rubbish' },
@@ -77,6 +78,7 @@ export const articleContent: Record<string, ContentSection[]> = {
     { type: 'image', src: '/images/uploads/2026/12/tersorium-replica.jpg', alt: 'A modern replica of a Roman sponge fixed to the end of a wooden stick.', caption: 'Rinse, repeat, pass it on. Possibly.' },
     { type: 'text', text: 'The Roman tool everyone has heard of is the tersorium, a sea sponge on the end of a stick. Most of what we think we know comes from one grim story in Seneca: a German captive, due to fight wild beasts in the arena, went to the latrine, the only place he was left alone, and used the sponge-stick kept there to end his own life.' },
     { type: 'text', text: 'From that single story grew the picture of Romans sharing a communal sponge, rinsed in running water or a bucket of vinegar. Maybe. Some archaeologists now argue the tersorium was a toilet brush for cleaning the seats, not the sitter. Romans also used pessoi, moss, rags and their left hand. The famous sponge may have been the least common of the lot.' },
+    { type: 'image', src: '/images/uploads/2026/12/roman-latrines-ostia.jpg', alt: 'A row of stone Roman latrine seats set side by side along a wall at Ostia Antica.', caption: 'No partitions, no paper, plenty of conversation.' },
     { type: 'heading', text: 'China Got There First' },
     { type: 'text', text: 'The oldest wiping sticks we can actually examine come from Xuanquanzhi, a relay station on the Silk Road in north-west China used from 111 BC to AD 109. In its latrine, archaeologists found sticks of wood and bamboo with cloth wrapped round one end.' },
     { type: 'text', text: 'In 2016 Cambridge researchers put the residue under a microscope and found the eggs of four kinds of intestinal worm. One was a liver fluke that could only have come from the wet south and east of China, far from the desert. Travellers had carried their parasites down the Silk Road and left them on the sticks.' },
@@ -108,7 +110,7 @@ export const articleContent: Record<string, ContentSection[]> = {
     { type: 'text', text: 'Joseph C. Gayetty, advertisement for Gayetty’s Medicated Paper (New York, 1859), Library of Congress, Printed Ephemera Collection.' },
     { type: 'text', text: 'Seth Wheeler, US Patents 117,355 (1871), 459,516 (15 September 1891) and 465,588 (22 December 1891).' },
     { type: 'subheading', text: 'Image credits' },
-    { type: 'text', text: 'Latrines at Ostia Antica: Fubar Obfusco, public domain. Ostraka of Themistocles, Ancient Agora Museum, Athens: Janmad, CC BY-SA 4.0, via Wikimedia Commons. Tersorium replica: Dickson Herdemerten (Hannibal21), CC BY 3.0, via Wikimedia Commons. Gayetty advertisement and Wheeler patent drawing: public domain.' },
+    { type: 'text', text: 'Athenian plate fragment: Metropolitan Museum of Art, New York, public domain (CC0). Latrines at Ostia Antica: Fubar Obfusco, public domain. Ostraka of Themistocles, Ancient Agora Museum, Athens: Janmad, CC BY-SA 4.0, via Wikimedia Commons. Tersorium replica: Dickson Herdemerten (Hannibal21), CC BY 3.0, via Wikimedia Commons. Gayetty advertisement and Wheeler patent drawing: public domain.' },
   ],
   'the-ancient-origins-of-fast-food': [
     { type: 'image', src: '/images/uploads/2026/09/roman-street-food-counter.jpg', alt: 'A painting of a Roman street: a queue of people holding bowls at a counter where cooks stir cauldrons over an open fire.', caption: 'The queue is the oldest part of the whole business.' },

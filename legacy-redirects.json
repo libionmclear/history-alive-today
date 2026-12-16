@@ -220,23 +220,23 @@
     "permanent": true
   },
   {
-    "source": "/happy-holidays-means-holy-days",
-    "destination": "/article/happy-holidays-means-holy-days",
+    "source": "/happy-holidays-still-means-christmas",
+    "destination": "/article/happy-holidays-still-means-christmas",
     "permanent": true
   },
   {
-    "source": "/happy-holidays-means-holy-days/",
-    "destination": "/article/happy-holidays-means-holy-days",
+    "source": "/happy-holidays-still-means-christmas/",
+    "destination": "/article/happy-holidays-still-means-christmas",
     "permanent": true
   },
   {
-    "source": "/:year(\\d{4})/:month(\\d{2})/happy-holidays-means-holy-days",
-    "destination": "/article/happy-holidays-means-holy-days",
+    "source": "/:year(\\d{4})/:month(\\d{2})/happy-holidays-still-means-christmas",
+    "destination": "/article/happy-holidays-still-means-christmas",
     "permanent": true
   },
   {
-    "source": "/:year(\\d{4})/:month(\\d{2})/happy-holidays-means-holy-days/",
-    "destination": "/article/happy-holidays-means-holy-days",
+    "source": "/:year(\\d{4})/:month(\\d{2})/happy-holidays-still-means-christmas/",
+    "destination": "/article/happy-holidays-still-means-christmas",
     "permanent": true
   },
   {
